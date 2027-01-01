@@ -12,7 +12,7 @@ require (
 	github.com/atotto/clipboard v0.1.4
 	github.com/charmbracelet/x/term v0.2.2
 	github.com/cockroachdb/errors v1.14.0
-	github.com/creack/pty v1.1.24
+	github.com/creack/pty v1.1.25
 	github.com/earthboundkid/versioninfo/v2 v2.24.1
 	github.com/galactixx/stringwrap v1.0.4
 	github.com/go-playground/validator/v10 v10.30.6
